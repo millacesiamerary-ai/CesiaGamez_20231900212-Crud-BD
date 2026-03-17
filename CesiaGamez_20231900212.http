@@ -1,0 +1,6 @@
+@CesiaGamez_20231900212_HostAddress = http://localhost:5002
+
+GET {{CesiaGamez_20231900212_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
